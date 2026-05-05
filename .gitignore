@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+env/
+
+# Secrets
+.env
+*.env
+.env.*
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Data cache (Kaggle datasets — trop lourds pour git)
+.cache/
+kagglehub/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
